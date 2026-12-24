@@ -1,0 +1,11 @@
+start 418346872165 largest n 1612 run length 1715 ok
+start 445969722294 largest n 1636 run length 1728 ok
+start 453273051862 largest n 1708 run length 1757 ok
+start 652614218763 largest n 1746 run length 1922 ok
+start 712311265810 largest n 1858 run length 1858 ok
+start 783274569646 largest n 1884 run length 1884 ok
+start 949555592339 largest n 1945 run length 1945 ok
+start 1102542152500 largest n 1996 run length 2006 ok
+start 1550254764943 largest n 2002 run length 2002 ok
+start 1575356265925 largest n 2200 run length 2203 ok
+failures 0
